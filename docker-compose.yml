@@ -1,0 +1,22 @@
+#version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/uploaded_docs:/app/uploaded_docs
+      - ./backend/chroma_db:/app/chroma_db
+      - ./backend/metadata.db:/app/metadata.db
+    env_file:
+      - ./backend/.env
+    restart: always
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: always
