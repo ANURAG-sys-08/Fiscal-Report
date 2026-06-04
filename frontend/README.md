@@ -1,73 +1,215 @@
-# React + TypeScript + Vite
+# 🎨 FiscalReport Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The FiscalReport Frontend is a modern React application that powers the user experience for the Financial Research Copilot.
 
-Currently, two official plugins are available:
+Built with **React**, **TypeScript**, and **Tailwind CSS**, the interface enables users to upload corporate filings, analyze financial metrics, compare companies, and interact with an AI-powered research assistant.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+# ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📤 Document Upload Portal
 
-## Expanding the ESLint configuration
+* Drag-and-drop PDF uploads
+* Multi-file ingestion support
+* Upload progress indicators
+* Metadata tagging during ingestion
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 💬 AI Research Copilot
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Ask questions about:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+* 10-K filings
+* 10-Q reports
+* Earnings call transcripts
+* Investor presentations
+
+Features:
+
+* Real-time chat interface
+* Inline source citations
+* Referenced document snippets
+* Financial context retrieval
+
+---
+
+## ⚔️ Company Comparison Workspace
+
+Compare multiple companies side-by-side:
+
+* Revenue growth
+* Profitability
+* Cash flow trends
+* Earnings performance
+
+Designed to provide balanced retrieval and unbiased analysis.
+
+---
+
+## 📈 Financial Analytics Dashboard
+
+Interactive visualizations for:
+
+* Revenue
+* Operating Income
+* Net Income
+* EPS
+* Operating Cash Flow
+
+Powered by responsive charts and dynamic filtering.
+
+---
+
+## 🎨 Modern UI/UX
+
+* Dark theme optimized for analysts and developers
+* Fully responsive design
+* Clean dashboard layout
+* Interactive data visualizations
+* Accessible component architecture
+
+---
+
+# 🛠️ Technology Stack
+
+| Category         | Technology        |
+| ---------------- | ----------------- |
+| Framework        | React             |
+| Language         | TypeScript        |
+| Styling          | Tailwind CSS      |
+| Charts           | Recharts          |
+| Icons            | Lucide React      |
+| State Management | React Context API |
+| Build Tool       | Vite              |
+
+---
+
+# 📂 Project Structure
+
+```text
+src/
+├── components/
+├── pages/
+├── context/
+├── hooks/
+├── services/
+├── utils/
+├── types/
+├── assets/
+└── App.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+# 🚀 Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Prerequisites
+
+* Node.js 18+
+* npm or yarn
+
+---
+
+## Installation
+
+```bash
+git clone <repository-url>
+cd frontend
+npm install
 ```
+
+---
+
+## Environment Variables
+
+Create a `.env` file if required:
+
+```env
+VITE_API_URL=http://localhost:8000
+```
+
+---
+
+## Start Development Server
+
+```bash
+npm run dev
+```
+
+Application will be available at:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Production build output:
+
+```text
+dist/
+```
+
+---
+
+## Preview Production Build
+
+```bash
+npm run preview
+```
+
+---
+
+# 🔗 Backend Integration
+
+The frontend communicates with the FiscalReport API to:
+
+* Upload and process documents
+* Query the RAG pipeline
+* Retrieve financial metrics
+* Generate AI-powered responses
+* Fetch company comparison data
+
+Default API endpoint:
+
+```text
+http://localhost:8000
+```
+
+---
+
+# 🌟 Future Enhancements
+
+* Authentication & user accounts
+* Saved research sessions
+* Real-time streaming responses
+* Advanced filtering
+* Collaborative workspaces
+* Report export capabilities
+* Mobile-first experience
+
+---
+
+# 📄 License
+
+This project is part of the FiscalReport platform and is intended for educational, research, and portfolio purposes.
+
+---
+
+# 👨‍💻 Built With
+
+* React
+* TypeScript
+* Tailwind CSS
+* Recharts
+* Vite
+
+Designed to provide a professional AI-powered financial research experience.
